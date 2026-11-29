@@ -1,3 +1,4 @@
+https://studentperformancepredictionsystem-zqpmwcbrhreqgnp7jwivsq.streamlit.app/
 🎓 Student Performance Prediction System
 
 📌 Project Overview
